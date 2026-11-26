@@ -4,4 +4,4 @@ const sequelize = new Sequelize({
     storage: './database.sqlite'
 });
 
-module.exports = ;
+module.exports = sequelize;
